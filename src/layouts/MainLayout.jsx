@@ -21,7 +21,10 @@ function MainLayout() {
     setIsMobileOpen(false)
   }, [location.pathname])
 
-  const pageTitle = pageTitles[location.pathname] || 'Dashboard'
+  const pageTitle =
+    location.pathname.startsWith('/analysis/')
+      ? 'Analysis Results'
+      : pageTitles[location.pathname] || 'Dashboard'
 
   return (
     <div className={`app-shell ${isSidebarCollapsed ? 'sidebar-collapsed' : ''}`}>

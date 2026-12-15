@@ -1,0 +1,230 @@
+.risk-map-page {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.risk-map-demo-note {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  border: 1px solid var(--color-warning-100);
+  border-radius: var(--radius-md);
+  background: var(--color-warning-50);
+  padding: var(--space-3) var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-normal);
+}
+
+.risk-map-source-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.risk-map-state {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.risk-map-error {
+  border-color: var(--color-danger-100);
+  background: var(--color-danger-50);
+  color: var(--color-danger-700);
+}
+
+.risk-map-error p {
+  margin: var(--space-2) 0 var(--space-4);
+}
+
+.risk-map-controls {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.risk-map-controls .ui-field {
+  width: min(100%, 20rem);
+}
+
+.risk-map-count {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.risk-map-count strong {
+  color: var(--color-text);
+}
+
+.risk-map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 22rem;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.risk-map-container-card {
+  overflow: hidden;
+  min-height: 32rem;
+}
+
+.risk-map {
+  width: 100%;
+  min-height: 32rem;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-muted);
+  z-index: 1;
+}
+
+.risk-map-marker {
+  background: transparent;
+  border: 0;
+}
+
+.risk-map-marker span {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 3px solid #ffffff;
+  border-radius: var(--radius-full);
+  background: var(--marker-color);
+  box-shadow: 0 2px 8px rgb(15 23 42 / 0.35);
+}
+
+.risk-map-sidebar {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.risk-map-details-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  color: var(--color-primary-700);
+}
+
+.risk-map-details-heading span {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+}
+
+.risk-map-details-heading h2,
+.risk-map-legend h2 {
+  margin: var(--space-1) 0 0;
+  color: var(--color-text);
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-tight);
+}
+
+.risk-map-detail-list {
+  display: grid;
+  gap: var(--space-3);
+  margin: var(--space-5) 0 0;
+}
+
+.risk-map-detail-list > div {
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-3);
+}
+
+.risk-map-detail-list dt {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+}
+
+.risk-map-detail-list dd {
+  margin: var(--space-1) 0 0;
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.risk-map-analysis-summary {
+  margin: var(--space-5) 0 0;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-relaxed);
+}
+
+.risk-map-legend > div {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.risk-map-legend span {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.risk-map-legend i {
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 2px solid #ffffff;
+  border-radius: var(--radius-full);
+  box-shadow: 0 0 0 1px var(--color-border-strong);
+}
+
+.risk-map-empty {
+  display: grid;
+  min-height: 32rem;
+  place-items: center;
+  align-content: center;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.risk-map-empty strong {
+  color: var(--color-text);
+}
+
+.risk-map-empty span {
+  font-size: var(--font-size-sm);
+}
+
+@media (max-width: 1023px) {
+  .risk-map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .risk-map-sidebar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .risk-map-controls,
+  .risk-map-demo-note {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .risk-map-controls .ui-field {
+    width: 100%;
+  }
+
+  .risk-map-source-tabs .ui-button {
+    flex: 1;
+  }
+
+  .risk-map-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .risk-map-container-card,
+  .risk-map {
+    min-height: 24rem;
+  }
+}
