@@ -57,7 +57,15 @@ src/
 ├── components/   # Reusable UI components
 │   ├── Navbar.jsx
 │   ├── PageHeader.jsx
-│   └── Sidebar.jsx
+│   ├── PlaceholderPage.jsx
+│   ├── Sidebar.jsx
+│   └── ui/
+│       ├── Badge.jsx
+│       ├── Button.jsx
+│       ├── Card.jsx
+│       ├── Input.jsx
+│       ├── SectionHeader.jsx
+│       └── Select.jsx
 ├── pages/        # Route-level page components
 │   ├── About.jsx
 │   ├── Dashboard.jsx
@@ -67,6 +75,8 @@ src/
 │   └── Settings.jsx
 ├── layouts/      # Shared application layouts
 │   └── MainLayout.jsx
+├── styles/
+│   └── design-tokens.css
 ├── services/     # API and external service integrations
 ├── hooks/        # Reusable React hooks
 ├── lib/          # Shared utilities and configuration
@@ -90,3 +100,7 @@ The root route redirects to `/dashboard`.
 ## Phase 2 architecture
 
 The application uses a shared responsive sidebar, navbar, and page layout. The current pages are placeholders for later feature phases.
+
+## Phase 3 design system
+
+The application uses centralized color, typography, spacing, radius, shadow, icon, focus, and status tokens. Reusable UI components provide consistent buttons, cards, badges, form controls, and section headers across all routes.

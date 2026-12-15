@@ -9,6 +9,7 @@ import {
   X,
 } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
+import Button from './ui/Button.jsx'
 
 const navigationItems = [
   { label: 'Dashboard', path: '/dashboard', icon: BarChart3 },
@@ -33,14 +34,15 @@ function Sidebar({ isMobileOpen, onClose }) {
           <span className="brand-name">HillSafe</span>
           <span className="brand-caption">Road Risk Intelligence</span>
         </span>
-        <button
-          type="button"
-          className="icon-button ml-auto md:hidden"
+        <Button
+          variant="ghost"
+          iconOnly
+          className="sidebar-close-button ml-auto text-white"
           onClick={onClose}
           aria-label="Close navigation menu"
         >
           <X size={20} />
-        </button>
+        </Button>
       </div>
 
       <nav className="sidebar-nav">

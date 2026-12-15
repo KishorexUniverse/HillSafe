@@ -1,20 +1,13 @@
-import PageHeader from '../components/PageHeader.jsx'
+import PlaceholderPage from '../components/PlaceholderPage.jsx'
 
 function ImageAnalysis() {
   return (
-    <>
-      <PageHeader
-        title="Image Analysis"
-        description="Prepare road imagery for condition analysis and visual risk inspection."
-      />
-      <section className="placeholder-panel">
-        <span className="placeholder-label">Phase 2 placeholder</span>
-        <h2>Road image workspace</h2>
-        <p>
-          Image upload and AI-assisted condition analysis will be implemented in a later phase.
-        </p>
-      </section>
-    </>
+    <PlaceholderPage
+      title="Image Analysis"
+      description="Prepare road imagery for condition analysis and visual risk inspection."
+      contentTitle="Road image workspace"
+      content="Image upload and AI-assisted condition analysis will be implemented in a later phase."
+    />
   )
 }
 

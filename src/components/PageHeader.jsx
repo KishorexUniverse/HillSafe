@@ -1,9 +1,10 @@
+import SectionHeader from './ui/SectionHeader.jsx'
+
 function PageHeader({ title, description }) {
   return (
-    <header className="page-header">
-      <h2 className="page-title">{title}</h2>
-      <p className="page-description">{description}</p>
-    </header>
+    <div className="page-header">
+      <SectionHeader title={title} description={description} />
+    </div>
   )
 }
 
