@@ -1,6 +1,6 @@
 # HillSafe
 
-HillSafe is an AI-based hill road condition monitoring and landslide risk assessment system. This repository currently contains the Phase 1 project foundation and a temporary setup verification screen.
+HillSafe is an AI-based hill road condition monitoring and landslide risk assessment system. The repository currently contains the Phase 1 project foundation and Phase 2 website architecture.
 
 ## Technology stack
 
@@ -8,6 +8,8 @@ HillSafe is an AI-based hill road condition monitoring and landslide risk assess
 - Vite
 - JavaScript (ES6+)
 - Tailwind CSS
+- React Router DOM
+- Lucide React
 - Node.js tooling
 - Vercel-compatible frontend deployment
 
@@ -53,8 +55,18 @@ npm run preview
 src/
 ├── assets/       # Images, icons, and other static assets
 ├── components/   # Reusable UI components
+│   ├── Navbar.jsx
+│   ├── PageHeader.jsx
+│   └── Sidebar.jsx
 ├── pages/        # Route-level page components
+│   ├── About.jsx
+│   ├── Dashboard.jsx
+│   ├── ImageAnalysis.jsx
+│   ├── Reports.jsx
+│   ├── RiskMap.jsx
+│   └── Settings.jsx
 ├── layouts/      # Shared application layouts
+│   └── MainLayout.jsx
 ├── services/     # API and external service integrations
 ├── hooks/        # Reusable React hooks
 ├── lib/          # Shared utilities and configuration
@@ -64,6 +76,17 @@ src/
 └── main.jsx      # React entry point
 ```
 
-## Phase 1 verification
+## Application routes
 
-The temporary setup screen confirms that React, Vite, and Tailwind CSS are configured. It also shows the current Phase 1 completion status.
+- `/dashboard`
+- `/analysis`
+- `/risk-map`
+- `/reports`
+- `/about`
+- `/settings`
+
+The root route redirects to `/dashboard`.
+
+## Phase 2 architecture
+
+The application uses a shared responsive sidebar, navbar, and page layout. The current pages are placeholders for later feature phases.
