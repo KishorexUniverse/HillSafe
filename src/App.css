@@ -1,0 +1,5 @@
+.setup-screen {
+  background:
+    radial-gradient(circle at top left, rgb(16 185 129 / 0.14), transparent 34rem),
+    linear-gradient(135deg, #f8fafc 0%, #ecfdf5 100%);
+}
